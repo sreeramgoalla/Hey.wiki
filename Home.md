@@ -1,1 +1,1 @@
-Welcome to the Hey wiki!
+Hey - It's an Awesome, Fantastic and an Amazing Blogging Service (Coming Soon)
